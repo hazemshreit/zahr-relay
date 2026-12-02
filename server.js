@@ -6,7 +6,7 @@ const http = require('http');
 const { WebSocketServer } = require('ws');
 
 const PORT = process.env.PORT || 8090;
-const MAX_PEERS = 3; // host + 3 joiners = 4 players
+const MAX_PEERS = 5; // host + 5 joiners = 6 players
 
 const server = http.createServer((req, res) => {
     res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' });
